@@ -11,16 +11,16 @@ pub fn main() void {
     // init
     rl.InitWindow(800, 600, "window");
     rl.SetTargetFPS(60);
-    const dot: geometry_mod.Vec2 = .{
-        .x = 300,
-        .y = 200,
+    var dot: geometry_mod.Boid = .{
+        .vel = .{ .x = 1, .y = 1},
+        .pos = .{ .x = 200, .y = 200},
     };
 
     // while window is opened
     while (!rl.WindowShouldClose()) {
         rl.BeginDrawing();
-        rl.DrawCircle(@intFromFloat(dot.x), @intFromFloat(dot.y), 5, rl.WHITE);
         rl.ClearBackground(rl.BLACK);
+        rl.DrawCircle(@intFromFloat(dot.pos.x), @intFromFloat(dot.pos.y), 5, rl.WHITE);
         rl.EndDrawing();
     }
 }
