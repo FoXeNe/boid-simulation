@@ -6,7 +6,7 @@
     //
     // It is redundant to include "zig" in this name because it is already
     // within the Zig package namespace.
-    .name = .foo,
+    .name = .boids,
     // This is a [Semantic Version](https://semver.org/).
     // In a future version of Zig it will be used for package deduplication.
     .version = "0.0.0",
@@ -22,7 +22,7 @@
     // original project's identity. Thus it is recommended to leave the comment
     // on the following line intact, so that it shows up in code reviews that
     // modify the field.
-    .fingerprint = 0x8c7365212e2aeec0, // Changing this has security and trust implications.
+    .fingerprint = 0xc90e4aeff9ef3bed, // Changing this has security and trust implications.
     // Tracks the earliest Zig version that the package considers to be a
     // supported use case.
     .minimum_zig_version = "0.17.1",
@@ -38,7 +38,7 @@
         //    // `hash`, otherwise you are communicating that you expect to find the old hash at
         //    // the new URL. If the contents of a URL change this will result in a hash mismatch
         //    // which will prevent zig from using it.
-        //    .url = "https://example.com/foo.tar.gz",
+        //    .url = "https://example.com/library.tar.gz",
         //
         //    // This is computed from the file contents of the directory of files that is
         //    // obtained after fetching `url` and applying the inclusion rules given by
@@ -52,7 +52,7 @@
         //    // When this is provided, the package is found in a directory relative to the
         //    // build root. In this case the package's hash is irrelevant and therefore not
         //    // computed. This field and `url` are mutually exclusive.
-        //    .path = "foo",
+        //    .path = "library",
         //
         //    // When this is set to `true`, a package is declared to be lazily
         //    // fetched. This makes the dependency only get fetched if it is
