@@ -24,6 +24,7 @@ pub fn main() void {
     // while window is opened
     while (!rl.WindowShouldClose()) {
         dot.move(rl.GetFrameTime());
+        dot.wrap(screenWidth, screenHeight);
         rl.BeginDrawing();
         rl.ClearBackground(rl.BLACK);
         rl.DrawCircle(@intFromFloat(dot.pos.x), @intFromFloat(dot.pos.y), 5, rl.WHITE);
